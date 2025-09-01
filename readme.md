@@ -44,6 +44,7 @@ python main.py --help
 - You can replace this with your own dataset (CSV) if desired.
 
 ## Author
-VANSH KAKKAR
-(2022UCA1917)
+SUVIR ARORA
+2022UCA1881
 `````
+
